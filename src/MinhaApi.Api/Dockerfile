@@ -2,7 +2,7 @@
 #   docker build -f src/MinhaApi.Api/Dockerfile -t minha-api .
 
 # ---------- build ----------
-FROM mcr.microsoft.com/dotnet/sdk:10.0 AS build
+FROM mcr.microsoft.com/dotnet/sdk:11.0 AS build
 WORKDIR /source
 
 # Directory.Packages.props traz as VERSOES dos pacotes (sem ele o restore pega versoes
